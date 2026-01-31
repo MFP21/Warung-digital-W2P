@@ -1,0 +1,121 @@
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #F0F5F1; /* Light green-gray, like fresh produce */
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+  height: 90vh;
+  max-height: 800px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.app-header {
+  background-color: #2E7D32; /* Deep vegetable green */
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+  border-bottom: 5px solid #FFC107; /* A splash of color like a banana or corn */
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+
+.app-header p {
+  margin: 0;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+.chat-box {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chat-message {
+  padding: 10px 15px;
+  border-radius: 18px;
+  max-width: 75%;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.user-message {
+  background-color: #E9ECEF; /* Neutral gray for the user */
+  color: #333;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.bot-message {
+  background-color: #D5E8D4; /* Soft, friendly green for the bot */
+  color: #1A531B;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+#chat-form {
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #E0E0E0;
+  background: #F8F9FA;
+  align-items: center;
+}
+
+#user-input {
+  flex-grow: 1;
+  border: 1px solid #CED4DA;
+  border-radius: 20px;
+  padding: 10px 15px;
+  font-size: 1em;
+  font-family: 'Nunito', sans-serif;
+}
+
+#user-input:focus {
+  outline: none;
+  border-color: #2E7D32;
+  box-shadow: 0 0 0 2px rgba(46, 125, 50, 0.2);
+}
+
+#chat-form button {
+  border: none;
+  background-color: #2E7D32; /* Same deep green as header */
+  color: white;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+#chat-form button:hover {
+  background-color: #1B5E20;
+}
+
+.send-icon {
+  fill: white;
+  width: 24px;
+  height: 24px;
+}
